@@ -1,0 +1,40 @@
+:root {
+  --bg: #0b0f14;
+  --card: #111318;
+  --muted: #9aa5b1;
+  --accent: #e50914;
+  --text: #ffffff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family: Inter, Roboto, Arial; background:var(--bg); color:var(--text);
+}
+.header{
+  display:flex; justify-content:space-between; align-items:center; padding:20px 40px; background:linear-gradient(180deg, rgba(0,0,0,0.6), transparent);
+}
+.logo{ font-size:20px; letter-spacing:1px }
+.header-right{display:flex; gap:12px; align-items:center}
+.btn{ background:var(--accent); color:#fff; border:none; padding:8px 12px; border-radius:6px; cursor:pointer }
+.btn-secondary{ background:#222; color:#ccc; border:1px solid #333 }
+.btn-danger{ background:#b91c1c }
+.page-body{ padding:24px 40px; max-width:1200px; margin:0 auto }
+.filterbar{ display:flex; gap:10px; align-items:center; margin-bottom:16px; flex-wrap:wrap }
+.filterbar input, .filterbar select { background:#0f1418; color:#fff; border:1px solid #26292c; padding:8px; border-radius:6px }
+.grid{ display:grid; grid-template-columns: repeat(auto-fill,minmax(220px,1fr)); gap:18px }
+.card{ background:var(--card); border-radius:8px; overflow:hidden; box-shadow: 0 6px 18px rgba(0,0,0,0.6) }
+.poster-wrap{ height:320px; overflow:hidden; background:#000; display:flex; align-items:center; justify-content:center }
+.poster-wrap img{ width:100%; height:100%; object-fit:cover }
+.card-body{ padding:12px }
+.card-body h3{ margin:0 0 8px 0; font-size:18px }
+.meta{ color:var(--muted); font-size:13px; margin-bottom:8px }
+.desc{ color:#c2c7cc; font-size:13px; max-height:40px; overflow:hidden }
+.card-actions{ display:flex; gap:8px; margin-top:10px }
+.login-wrap{ display:flex; align-items:center; justify-content:center; height:80vh }
+.login-form{ background:#0f1418; padding:24px; border-radius:8px; box-shadow:0 8px 32px rgba(0,0,0,0.6) }
+.login-form input{ display:block; width:260px; padding:10px; margin:8px 0; border-radius:6px; background:#0b0f14; border:1px solid #222; color:#fff }
+.login-form h2{ margin:0 0 12px }
+.modal{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(2,6,10,0.6) }
+.modal-inner{ background:var(--card); padding:18px; border-radius:8px; width:720px }
+.movie-form input, .movie-form select, .movie-form textarea { width:100%; padding:8px; margin:6px 0; background:#0f1418; border:1px solid #272a2d; color:#fff; border-radius:6px }
+.movie-form textarea{ height:100px; resize:vertical }
+.error{ color:#ff6b6b; margin-top:8px}
