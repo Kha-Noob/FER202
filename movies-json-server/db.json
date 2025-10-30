@@ -1,0 +1,25 @@
+{
+  "accounts": [
+    { "id": 1, "username": "admin", "password": "123" },
+    { "id": 2, "username": "user1", "password": "123" }
+  ],
+  "genres": [
+    { "id": 1, "name": "Sci-Fi" },
+    { "id": 2, "name": "Action" },
+    { "id": 3, "name": "Drama" },
+    { "id": 4, "name": "Adventure" },
+    { "id": 5, "name": "Thriller" }
+  ],
+  "movies": [
+    { "id": 1, "title": "Interstellar","poster":"/posters/movie1.jpg","description":"A team travels through a wormhole to save humanity.","genreId":1,"year":2014,"country":"USA","duration":169 },
+    { "id": 2, "title": "Inception","poster":"/posters/movie2.jpg","description":"A thief steals information through dream-sharing technology.","genreId":1,"year":2010,"country":"USA","duration":148 },
+    { "id": 3, "title": "Avengers: Endgame","poster":"/posters/movie3.jpg","description":"Avengers assemble to undo Thanos' actions.","genreId":2,"year":2019,"country":"USA","duration":181 },
+    { "id": 4, "title": "The Dark Knight","poster":"/posters/movie4.jpg","description":"Batman faces the Joker.","genreId":2,"year":2008,"country":"USA","duration":152 },
+    { "id": 5, "title": "Spider-Man: No Way Home","poster":"/posters/movie5.jpg","description":"Spider-Man deals with multiverse chaos.","genreId":2,"year":2021,"country":"USA","duration":148 },
+    { "id": 6, "title": "The Matrix","poster":"/posters/movie6.jpg","description":"A hacker discovers reality is a simulation.","genreId":1,"year":1999,"country":"USA","duration":136 },
+    { "id": 7, "title": "Dune","poster":"/posters/movie7.jpg","description":"A noble family fights for control of Arrakis.","genreId":4,"year":2021,"country":"USA","duration":155 },
+    { "id": 8, "title": "Tenet","poster":"/posters/movie8.jpg","description":"A secret agent manipulates time to prevent World War III.","genreId":5,"year":2020,"country":"USA","duration":150 },
+    { "id": 9, "title": "Joker","poster":"/posters/movie9.jpg","description":"The origin of one of Gotham’s most notorious villains.","genreId":3,"year":2019,"country":"USA","duration":122 },
+    { "id": 10, "title": "John Wick","poster":"/posters/movie10.jpg","description":"A retired hitman seeks vengeance against the mobsters who wronged him.","genreId":2,"year":2014,"country":"USA","duration":101 }
+  ]
+}
